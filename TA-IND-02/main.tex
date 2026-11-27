@@ -1,0 +1,56 @@
+\documentclass[onecolumn,12pt]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+
+\AtBeginDocument{\spanishplainpercent}
+\renewcommand{\arraystretch}{1.12}
+
+\title{Priorizaci\'on de requisitos con MoSCoW, Kano y votaci\'on ponderada\\Unidad educativa: matr\'icula y calificaciones}
+\author{Mendoza Palma Allan Jeremy\\Universidad T\'ecnica Estatal de Quevedo\\Ingenier\'ia de Software -- Ingenier\'ia de Requisitos (ISR-401)}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Dato acad\'emico} & \textbf{Informaci\'on} \\
+\midrule
+Actividad & TA-IND-02: Priorizaci\'on de requisitos \\
+Estudiante & Mendoza Palma Allan Jeremy \\
+Docente & Gleiston Cicer\'on Guerrero Ulloa, PhD \\
+Asignatura & Ingenier\'ia de Requisitos (ISR-401) \\
+Unidad & Unidad 2 \\
+Per\'iodo acad\'emico & SPA 2026--2027 \\
+Paralelo & B \\
+Dominio asignado & Unidad educativa: matr\'icula y calificaciones \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\IfFileExists{secciones/00_fundamento.tex}{\input{secciones/00_fundamento.tex}}{}
+\IfFileExists{secciones/01_requisitos.tex}{\input{secciones/01_requisitos.tex}}{}
+\IfFileExists{secciones/02_moscow.tex}{\input{secciones/02_moscow.tex}}{}
+\IfFileExists{secciones/03_kano.tex}{\input{secciones/03_kano.tex}}{}
+\IfFileExists{secciones/04_votacion.tex}{\input{secciones/04_votacion.tex}}{}
+\IfFileExists{secciones/05_comparacion.tex}{\input{secciones/05_comparacion.tex}}{}
+\IfFileExists{secciones/06_decision.tex}{\input{secciones/06_decision.tex}}{}
+\IfFileExists{secciones/07_uso_ia.tex}{\input{secciones/07_uso_ia.tex}}{}
+\IfFileExists{secciones/08_consentimiento.tex}{\input{secciones/08_consentimiento.tex}}{}
+
+\nocite{pohl2025,wiegers2013,ireb2026,iso29148,lopdp2021,acm2018}
+\bibliographystyle{IEEEtran}
+\bibliography{referencias}
+
+\end{document}
