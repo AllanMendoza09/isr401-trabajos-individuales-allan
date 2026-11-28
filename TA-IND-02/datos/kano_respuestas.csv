@@ -1,0 +1,41 @@
+participante_id,caracteristica_id,funcional,disfuncional
+P01,K01,Me gusta.,Puedo tolerarlo.
+P01,K02,Me resulta indiferente.,Puedo tolerarlo.
+P01,K03,Me resulta indiferente.,No me gusta.
+P01,K04,Me gusta.,No me gusta.
+P01,K05,Es algo que espero.,Puedo tolerarlo.
+P01,K06,Me gusta.,Puedo tolerarlo.
+P01,K07,Me gusta.,Puedo tolerarlo.
+P01,K08,Puedo tolerarlo.,Puedo tolerarlo.
+P03,K01,Es algo que espero.,No me gusta.
+P03,K02,Me gusta.,No me gusta.
+P03,K03,Me gusta.,No me gusta.
+P03,K04,Es algo que espero.,No me gusta.
+P03,K05,Me gusta.,No me gusta.
+P03,K06,Me gusta.,Puedo tolerarlo.
+P03,K07,Me gusta.,Me gusta.
+P03,K08,Puedo tolerarlo.,Me gusta.
+P04,K01,Es algo que espero.,Me resulta indiferente.
+P04,K02,Es algo que espero.,Puedo tolerarlo.
+P04,K03,Es algo que espero.,Puedo tolerarlo.
+P04,K04,Es algo que espero.,Puedo tolerarlo.
+P04,K05,Me gusta.,Me resulta indiferente.
+P04,K06,Me gusta.,Puedo tolerarlo.
+P04,K07,Es algo que espero.,Me resulta indiferente.
+P04,K08,Es algo que espero.,Me resulta indiferente.
+P02,K01,Es algo que espero.,Puedo tolerarlo.
+P02,K02,Me gusta.,No me gusta.
+P02,K03,Me gusta.,No me gusta.
+P02,K04,Me gusta.,No me gusta.
+P02,K05,Me gusta.,No me gusta.
+P02,K06,Me gusta.,No me gusta.
+P02,K07,Me gusta.,Puedo tolerarlo.
+P02,K08,Me gusta.,Puedo tolerarlo.
+P05,K01,Es algo que espero.,Puedo tolerarlo.
+P05,K02,Me gusta.,No me gusta.
+P05,K03,Me gusta.,Es algo que espero.
+P05,K04,Me gusta.,No me gusta.
+P05,K05,Me resulta indiferente.,No me gusta.
+P05,K06,Es algo que espero.,Puedo tolerarlo.
+P05,K07,Es algo que espero.,No me gusta.
+P05,K08,Es algo que espero.,No me gusta.

@@ -1,0 +1,30 @@
+\section{Instrumento de votación ponderada}\label{sec:votacion}
+Tres participantes identificados como P06--P08 distribuyeron exactamente 100 puntos enteros por persona entre los veinte requisitos; se permitieron puntuaciones de cero. Los datos transcritos sin alteración se conservan en \path{datos/votacion.csv}. La hoja siguiente relaciona los identificadores votados con el catálogo vigente; la exportación original registra identificadores y valores, sin una descripción de requisito en sus encabezados.
+\begin{longtable}{@{}p{1.8cm}p{9.7cm}p{1.8cm}@{}}
+\toprule \textbf{ID} & \textbf{Elemento} & \textbf{Puntos} \\\midrule
+\endfirsthead
+\toprule \textbf{ID} & \textbf{Elemento} & \textbf{Puntos} \\\midrule
+\endhead
+RF-01 & Registro de estudiante & 0--100 \\
+RF-02 & Autenticación & 0--100 \\
+RF-03 & Oferta de cursos & 0--100 \\
+RF-04 & Matrícula & 0--100 \\
+RF-05 & Control de cupos & 0--100 \\
+RF-06 & Comprobante de matrícula & 0--100 \\
+RF-07 & Asignación docente & 0--100 \\
+RF-08 & Registro de calificación & 0--100 \\
+RF-09 & Corrección de calificación & 0--100 \\
+RF-10 & Consulta de notas & 0--100 \\
+RF-11 & Boletín académico & 0--100 \\
+RF-12 & Reporte de matrícula & 0--100 \\
+RNF-01 & Rendimiento de matrícula & 0--100 \\
+RNF-02 & Disponibilidad & 0--100 \\
+RNF-03 & Privacidad de calificaciones & 0--100 \\
+RNF-04 & Facilidad de uso de matrícula & 0--100 \\
+RNF-05 & Compatibilidad móvil & 0--100 \\
+RNF-06 & Copia de seguridad & 0--100 \\
+RNF-07 & Recuperación del servicio & 0--100 \\
+RNF-08 & Trazabilidad de modificaciones & 0--100 \\
+\bottomrule
+\end{longtable}
+\noindent\textbf{Reglas de comprobación:} cada participante debe presentar 20 requisitos distintos, valores enteros no negativos y suma individual exacta de 100 puntos. La suma conjunta es 300 puntos. La suma por requisito se definirá como $V_i=\sum_{p\in\{\mathrm{P06,P07,P08}\}}v_{pi}$. Se conservarán rangos promedio para empates sin asignar preferencias inexistentes.

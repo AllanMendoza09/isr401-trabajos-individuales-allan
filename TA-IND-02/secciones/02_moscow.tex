@@ -1,0 +1,33 @@
+\section{Priorización MoSCoW}\label{sec:moscow}
+La priorización utiliza Must (indispensable), Should (importante), Could (conveniente) y Won't (fuera del alcance de la versión). Los puntos expresan esfuerzo relativo propuesto; no son horas de trabajo ni datos históricos de una institución.
+\begingroup\footnotesize\renewcommand{\arraystretch}{1.07}
+\begin{longtable}{@{}p{1.2cm}p{1.6cm}p{1.4cm}p{9.7cm}@{}}
+\caption{Categorías, puntos relativos y motivos de prioridad}\label{tab:moscow}\\
+\toprule \textbf{ID} & \textbf{Categoría} & \textbf{Puntos} & \textbf{Justificación} \\ \midrule
+\endfirsthead
+\toprule \textbf{ID} & \textbf{Categoría} & \textbf{Puntos} & \textbf{Justificación (continuación)} \\ \midrule
+\endhead
+\bottomrule\endlastfoot
+RF-01 & Must & 5 & La matrícula y las notas necesitan un expediente único por estudiante. \\
+RF-02 & Must & 5 & El control de acceso es condición previa para operaciones académicas con datos personales. \\
+RF-03 & Must & 3 & La oferta disponible debe conocerse antes de elegir un paralelo de matrícula. \\
+RF-04 & Must & 8 & Formalizar la inscripción es uno de los procesos principales del sistema. \\
+RF-05 & Must & 5 & La validación del cupo impide inscripciones incompatibles con la capacidad. \\
+RF-06 & Should & 3 & El comprobante facilita el respaldo, pero puede emitirse por secretaría en la versión inicial. \\
+RF-07 & Must & 5 & Solo un docente asignado debe gestionar las evaluaciones de su asignatura. \\
+RF-08 & Must & 5 & El almacenamiento de notas constituye la función principal del módulo de calificaciones. \\
+RF-09 & Should & 5 & La corrección autorizada puede tratarse mediante secretaría durante una primera entrega. \\
+RF-10 & Must & 3 & La consulta permite que el estudiante acceda al resultado del registro de notas. \\
+RF-11 & Should & 5 & El boletín puede generarse manualmente mientras exista consulta de resultados. \\
+RF-12 & Could & 3 & El reporte administrativo puede incorporarse después de estabilizar las matrículas. \\
+RNF-01 & Should & 5 & El rendimiento aporta valor en picos de inscripción, pero admite mejora progresiva. \\
+RNF-02 & Should & 8 & La meta de disponibilidad necesita operación y seguimiento continuos fuera del núcleo funcional. \\
+RNF-03 & Must & 5 & La confidencialidad de notas es imprescindible desde la primera publicación. \\
+RNF-04 & Could & 3 & La prueba de autonomía mide una mejora de experiencia no bloqueante. \\
+RNF-05 & Could & 5 & La lectura móvil amplía el acceso, pero no condiciona el registro inicial de notas. \\
+RNF-06 & Should & 3 & Los respaldos reducen la exposición a pérdida de datos y deben planificarse pronto. \\
+RNF-07 & Could & 5 & La recuperación automática puede añadirse como incremento de resiliencia. \\
+RNF-08 & Should & 3 & La auditoría detallada acompaña el tratamiento de correcciones autorizado en RF-09. \\
+\end{longtable}\endgroup
+\[E_{\mathrm{total}}=92,\qquad E_{\mathrm{Must}}=44,\qquad P_{\mathrm{Must}}=\frac{44}{92}\times100=47{,}83\,\%\leq60\,\%.\]
+\noindent La distribución se mantiene dentro del límite de esfuerzo. Los requisitos clasificados Must no dependen de una función clasificada Could.

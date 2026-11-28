@@ -1,0 +1,32 @@
+\section{Requisitos del sistema}\label{sec:requisitos}
+El caso analiza los procesos de matrícula y calificaciones de una unidad educativa. Se especifican doce requisitos funcionales y ocho requisitos de calidad; los valores de las pruebas son umbrales propuestos y no mediciones institucionales.
+\begingroup\small\renewcommand{\arraystretch}{1.07}
+\begin{longtable}{@{}p{0.12\linewidth}p{0.83\linewidth}@{}}
+\caption{Catálogo de veinte requisitos del sistema escolar}\label{tab:catalogo}\\
+\toprule \textbf{ID} & \textbf{Descripción del requisito} \\ \midrule
+\endfirsthead
+\toprule \textbf{ID} & \textbf{Descripción (continuación)} \\ \midrule
+\endhead
+\bottomrule\endlastfoot
+\textbf{RF-01} & El sistema deberá crear el expediente académico de un estudiante con un identificador institucional no repetido cuando secretaría valide sus datos y confirme que no existe un registro anterior, con el fin de disponer de una identificación única para sus trámites escolares. \\
+\textbf{RF-02} & El sistema deberá autenticar la identidad de cada usuario con sus credenciales institucionales cuando solicite acceso al portal, con el fin de habilitar el ingreso según el perfil asignado. \\
+\textbf{RF-03} & El sistema deberá presentar la lista de cursos y paralelos ofertados para un período lectivo cuando una persona autorizada consulte la oferta académica, con el fin de identificar las alternativas de matrícula. \\
+\textbf{RF-04} & El sistema deberá registrar en línea la matrícula del estudiante en el paralelo elegido cuando exista disponibilidad de cupo y se cumplan las condiciones académicas configuradas, con el fin de formalizar su inscripción en el período lectivo. \\
+\textbf{RF-05} & El sistema deberá rechazar el registro de matrícula en un paralelo cuando la cantidad de estudiantes matriculados alcance el cupo definido para ese paralelo, con el fin de evitar inscripciones por encima de su capacidad. \\
+\textbf{RF-06} & El sistema deberá generar un comprobante digital con código de matrícula, identificación del estudiante, paralelo y período lectivo cuando se confirme la inscripción, con el fin de proporcionar evidencia de la matrícula registrada. \\
+\textbf{RF-07} & El sistema deberá vincular al docente autorizado con la asignatura y el paralelo a su cargo cuando coordinación académica confirme la distribución docente, con el fin de determinar quién puede ingresar las calificaciones. \\
+\textbf{RF-08} & El sistema deberá registrar la calificación numérica correspondiente a una evaluación de un estudiante matriculado cuando el docente asignado confirme un valor permitido por la escala institucional, con el fin de conservar el resultado académico. \\
+\textbf{RF-09} & El sistema deberá conservar una nueva versión de una calificación con el motivo de la corrección cuando el responsable autorizado apruebe el cambio, con el fin de mantener el historial del registro académico. \\
+\textbf{RF-10} & El sistema deberá presentar al estudiante autenticado las calificaciones publicadas correspondientes al período lectivo seleccionado cuando consulte su información académica, con el fin de permitirle conocer sus resultados. \\
+\textbf{RF-11} & El sistema deberá producir el boletín académico digital de un estudiante con las asignaturas y calificaciones publicadas cuando secretaría solicite ese documento para un período lectivo, con el fin de respaldar sus resultados escolares. \\
+\textbf{RF-12} & El sistema deberá generar un informe con el número de estudiantes matriculados por paralelo para el período lectivo elegido cuando una autoridad académica solicite la consulta, con el fin de supervisar la ocupación de la oferta. \\
+\textbf{RNF-01} & El sistema deberá completar al menos el 95 \% de las solicitudes de registro de matrícula en un tiempo de 3 segundos o menos cuando se ejecuten 100 solicitudes concurrentes sobre un conjunto de 3000 estudiantes de prueba, con el fin de acotar los tiempos de respuesta durante la inscripción. \\
+\textbf{RNF-02} & El sistema deberá alcanzar al menos un 99,5 \% de disponibilidad del portal durante un mes calendario, contabilizando las interrupciones por mantenimiento, cuando se supervise el servicio mediante comprobaciones periódicas desde una red externa, con el fin de sostener el acceso a la información escolar. \\
+\textbf{RNF-03} & El sistema deberá denegar el acceso a calificaciones de estudiantes ajenos en el 100 \% de 50 solicitudes sin autorización cuando se prueben cuentas con perfiles de estudiante, docente y secretaría, con el fin de impedir la divulgación indebida de información académica. \\
+\textbf{RNF-04} & El sistema deberá permitir que al menos 18 de 20 usuarios adultos sin experiencia previa completen una matrícula de prueba en 5 minutos o menos cuando usen la interfaz por primera vez sin recibir asistencia, con el fin de comprobar la autonomía del proceso. \\
+\textbf{RNF-05} & El sistema deberá presentar las pantallas de consulta de matrícula y calificaciones sin barras de desplazamiento horizontal en cinco anchos de pantalla de prueba entre 360 y 768 píxeles cuando se revisen desde navegadores móviles actuales, con el fin de permitir la lectura desde teléfonos. \\
+\textbf{RNF-06} & El sistema deberá generar por lo menos una copia íntegra de los datos de matrícula y calificaciones cada 24 horas cuando opere en el entorno institucional, con el fin de disponer de un punto de recuperación de la información. \\
+\textbf{RNF-07} & El sistema deberá restablecer la consulta de calificaciones en 60 minutos o menos cuando se simule la interrupción total del servidor en un ambiente controlado de recuperación, con el fin de limitar la duración de la suspensión del servicio. \\
+\textbf{RNF-08} & El sistema deberá conservar en el registro de auditoría el 100 \% de 50 cambios de calificaciones autorizados, incluyendo responsable, instante, valor previo y valor resultante, cuando se ejecuten las modificaciones de prueba, con el fin de respaldar la revisión de cambios académicos. \\
+\end{longtable}\endgroup
+\noindent\textbf{Verificación.} El archivo \path{datos/requisitos.csv} vincula cada identificador con el criterio de aceptación. Los cupos, la escala de notas y las reglas escolares se configuran con información de la institución, no se asumen como políticas ya comprobadas.

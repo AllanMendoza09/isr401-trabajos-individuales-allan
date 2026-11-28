@@ -1,0 +1,12 @@
+\section{Fundamento metodológico y alcance}\label{sec:fundamento}
+El trabajo individual aborda una propuesta de sistema para una unidad educativa, limitada a la matrícula y al registro y consulta de calificaciones. Se consideran como partes interesadas secretaría, docentes, estudiantes, representantes y autoridades. La unidad educativa no se identifica con una institución específica; sus procedimientos deben contrastarse antes de cualquier implantación.
+
+\noindent\textbf{Calidad de requisitos.} Para esta especificación se aplican necesidad, adecuación, ausencia de ambigüedad, completitud, singularidad, factibilidad, verificabilidad, corrección y conformidad de estructura. Cada requisito funcional describe una capacidad observable; cada requisito de calidad contiene métrica, umbral y condición de prueba. El marco general de ingeniería de requisitos se fundamenta en \cite{iso29148,pohl2025,wiegers2013,ireb2026}.
+
+\noindent\textbf{Dimensionamiento académico.} Para la prueba de carga se utiliza un conjunto simulado de 3000 estudiantes, no una cifra oficial de matrícula del centro. La escala de calificaciones, los cupos y las reglas de aprobación se consideran parámetros configurables definidos por la autoridad.
+
+\noindent\textbf{MoSCoW.} Clasifica la prioridad de implementación en Must (imprescindible), Should (importante), Could (conveniente) y Won't (excluido de esta versión). Las estimaciones se expresan en puntos relativos y se emplean únicamente como una hipótesis de planificación, no como un compromiso institucional. El esfuerzo de Must no podrá superar el 60\,\% del total.
+
+\noindent\textbf{Kano.} Cada característica se plantea mediante dos preguntas: una describe su presencia y otra su ausencia. Las cinco respuestas ordinales de preferencia se combinan en una matriz que produce A (atractiva), O (unidimensional), M (obligatoria), I (indiferente), R (inversa) o Q (cuestionable). La categoría no es un orden numérico comparable directamente con MoSCoW.
+
+\noindent\textbf{Votación ponderada.} Cada persona distribuye 100 puntos enteros entre los veinte requisitos, admite el cero y no puede repetir un identificador. El puntaje global de un requisito es la suma de los tres votos. Una puntuación alta expresa preferencia de las personas consultadas y no sustituye la revisión de dependencias técnicas.

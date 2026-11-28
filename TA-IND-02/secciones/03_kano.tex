@@ -1,0 +1,27 @@
+\section{Cuestionario Kano}\label{sec:kano}
+Se aplicaron ocho parejas de preguntas a cinco participantes codificados P01--P05. Las preguntas siguientes reproducen el instrumento que originó los registros; sus respuestas se conservan en \path{datos/kano_respuestas.csv}. La técnica separa presencia y ausencia de una misma característica.
+\noindent\textbf{Escala aplicada:} 1 = Me gusta; 2 = Es algo que espero; 3 = Me resulta indiferente; 4 = Puedo tolerarlo; 5 = No me gusta.
+\begin{enumerate}
+\item \textbf{K01 (RF-04) — Registro de matrícula en línea.} \textit{Funcional:} ¿Cómo se sentiría si pudiera registrar la matrícula en línea en el paralelo seleccionado, siempre que haya cupo? \textit{Disfuncional:} ¿Cómo se sentiría si la matrícula solo pudiera registrarse de forma presencial?
+\item \textbf{K02 (RF-06) — Comprobante digital de matrícula.} \textit{Funcional:} ¿Cómo se sentiría si, al confirmar la matrícula, el sistema generara un comprobante digital con código, estudiante, paralelo y período? \textit{Disfuncional:} ¿Cómo se sentiría si, al confirmar la matrícula, no se entregara ningún comprobante digital?
+\item \textbf{K03 (RF-08) — Registro docente de calificaciones.} \textit{Funcional:} ¿Cómo se sentiría si el docente pudiera registrar en el sistema la calificación numérica de cada evaluación? \textit{Disfuncional:} ¿Cómo se sentiría si las calificaciones de las evaluaciones no pudieran registrarse en el sistema?
+\item \textbf{K04 (RF-10) — Consulta de calificaciones publicadas.} \textit{Funcional:} ¿Cómo se sentiría si pudiera consultar en el sistema sus calificaciones publicadas del período seleccionado? \textit{Disfuncional:} ¿Cómo se sentiría si no pudiera consultar en el sistema sus calificaciones publicadas?
+\item \textbf{K05 (RF-11) — Boletín digital de calificaciones.} \textit{Funcional:} ¿Cómo se sentiría si secretaría pudiera generar un boletín digital con asignaturas y calificaciones publicadas? \textit{Disfuncional:} ¿Cómo se sentiría si no se pudiera generar un boletín digital y el expediente solo estuviera en físico?
+\item \textbf{K06 (RNF-01) — Tiempo de registro de matrícula.} \textit{Funcional:} ¿Cómo se sentiría si el registro de matrícula se completara en menos de tres segundos incluso con muchas solicitudes simultáneas? \textit{Disfuncional:} ¿Cómo se sentiría si el registro de matrícula tardara más de tres segundos cuando hay muchas solicitudes simultáneas?
+\item \textbf{K07 (RNF-04) — Matrícula simulada sin ayuda.} \textit{Funcional:} ¿Cómo se sentiría si pudiera completar una matrícula simulada sin ayuda y en cinco minutos o menos, la primera vez que usa el sistema? \textit{Disfuncional:} ¿Cómo se sentiría si requiriera ayuda o más de cinco minutos para completar una matrícula simulada la primera vez?
+\item \textbf{K08 (RNF-05) — Lectura móvil sin desplazamiento horizontal.} \textit{Funcional:} ¿Cómo se sentiría si pudiera consultar la matrícula y las notas en su teléfono sin desplazamiento horizontal? \textit{Disfuncional:} ¿Cómo se sentiría si, al consultar la matrícula y las notas en su teléfono, la pantalla se desplazara horizontalmente?
+\end{enumerate}
+\noindent\textbf{Matriz de evaluación:} filas funcionales y columnas disfuncionales (opciones 1 a 5).
+\begin{center}\small
+\begin{tabular}{c|ccccc}
+\toprule
+F\textbackslash{}D & 1 & 2 & 3 & 4 & 5 \\\midrule
+1 & Q & A & A & A & O \\
+2 & R & I & I & I & M \\
+3 & R & I & I & I & M \\
+4 & R & I & I & I & M \\
+5 & R & R & R & R & Q \\
+\bottomrule
+\end{tabular}
+\end{center}
+Las etiquetas resultantes significan A: atractiva; O: unidimensional; M: obligatoria; I: indiferente; R: inversa; Q: cuestionable. Cada pareja se evalúa de forma independiente. Para resumir una característica se empleará su categoría modal; en caso de empate se conservarán todas las categorías empatadas. Las preguntas efectivamente aplicadas no se modifican retrospectivamente.
