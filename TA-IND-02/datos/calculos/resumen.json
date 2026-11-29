@@ -1,0 +1,23 @@
+{
+  "registros_kano": 40,
+  "participantes_kano": 5,
+  "registros_votacion": 60,
+  "votantes": 3,
+  "puntos_totales_votacion": 300,
+  "esfuerzo_total": 92,
+  "esfuerzo_must": 44,
+  "porcentaje_must": 47.826087,
+  "spearman": 0.660499941,
+  "rangos": "medios descendentes",
+  "empates": "se conservan",
+  "kano_moda": {
+    "K01": "I",
+    "K02": "O",
+    "K03": "O",
+    "K04": "O",
+    "K05": "O",
+    "K06": "A",
+    "K07": "A",
+    "K08": "I"
+  }
+}

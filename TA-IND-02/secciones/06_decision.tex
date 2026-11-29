@@ -1,0 +1,31 @@
+\section{Propuesta de alcance de la primera versión}\label{sec:decision}
+El criterio de corte propuesto incorpora los nueve Must y difiere los once restantes para incrementos posteriores. El orden de prioridad final coloca primero los Must, luego Should y Could; dentro de cada grupo ordena los votos en forma descendente y resuelve empates por identificador. Este orden sirve para deliberar el alcance y no reemplaza las dependencias de implementación. El esfuerzo inicial estimado es $44$ de $92$ puntos ($47{,}83\,\%$); la selección no constituye una decisión aprobada por una unidad educativa.
+
+\begingroup\footnotesize\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{@{}p{1.2cm}p{1.25cm}p{1.7cm}p{1.8cm}p{8.45cm}@{}}
+\caption{Decisión propuesta por requisito}\label{tab:alcance}\tabularnewline
+\toprule\textbf{Orden} & \textbf{ID} & \textbf{MoSCoW} & \textbf{V1} & \textbf{Motivo y relación relevante}\\\midrule\endfirsthead
+\toprule\textbf{Orden} & \textbf{ID} & \textbf{MoSCoW} & \textbf{V1} & \textbf{Motivo}\\\midrule\endhead
+\bottomrule\endlastfoot
+1 & RF-04 & Must & Incluir & Matrícula como proceso central; 31 votos; K01=I.\\
+2 & RF-08 & Must & Incluir & Registro de calificaciones como función central; 25 votos; K03=O.\\
+3 & RF-05 & Must & Incluir & Control de cupos asociado a RF-04; 24 votos.\\
+4 & RF-01 & Must & Incluir & Expediente base para matrícula y registro académico; 21 votos.\\
+5 & RF-10 & Must & Incluir & Consulta dependiente de notas registradas; 19 votos; K04=O.\\
+6 & RF-07 & Must & Incluir & Asignación docente necesaria antes de RF-08; 18 votos.\\
+7 & RF-02 & Must & Incluir & Autenticación para separar perfiles y permisos; 16 votos.\\
+8 & RNF-03 & Must & Incluir & Denegación de accesos indebidos a notas; 15 votos.\\
+9 & RF-03 & Must & Incluir & Oferta disponible antes de registrar RF-04; 11 votos.\\
+10 & RF-09 & Should & Posponer & Correcciones documentadas por el procedimiento académico externo; 17 votos.\\
+11 & RF-06 & Should & Posponer & Comprobante con 13 votos; respaldo alternativo por secretaría; K02=O.\\
+12 & RF-11 & Should & Posponer & Boletín digital con alternativa manual; 12 votos; K05=O.\\
+13 & RNF-02 & Should & Posponer & Meta de disponibilidad sujeta a capacidad operativa; 12 votos.\\
+14 & RNF-01 & Should & Posponer & Meta de respuesta en carga para mejora posterior; 11 votos; K06=A.\\
+15 & RNF-06 & Should & Posponer & Copias diarias como objetivo formal de calidad; 8 votos.\\
+16 & RNF-08 & Should & Posponer & Auditoría detallada asociada a RF-09; 5 votos.\\
+17 & RF-12 & Could & Posponer & Reporte administrativo con 18 votos; no bloquea RF-04 ni RF-08.\\
+18 & RNF-04 & Could & Posponer & Ensayo de autogestión con adultos; 9 votos; K07=A.\\
+19 & RNF-05 & Could & Posponer & Visualización móvil; 9 votos; K08=I.\\
+20 & RNF-07 & Could & Posponer & Recuperación cronometrada para otra fase; 6 votos.\\
+\end{longtable}\endgroup
+\noindent\textbf{Alternativa examinada.} Escoger simplemente los nueve requisitos con mayor votación incluiría RF-12 y RF-09 antes que RF-03 y RNF-03. Se descarta como regla única porque podría relegar consulta de oferta, controles de autorización o dependencias que condicionan el funcionamiento mínimo. Los once requisitos no incluidos son \emph{aplazados}, no rechazados definitivamente; el corte deberá revisarse con los responsables de los procesos escolares.

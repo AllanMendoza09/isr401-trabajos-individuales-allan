@@ -1,6 +1,6 @@
 \section{Cuestionario Kano}\label{sec:kano}
 Se aplicaron ocho parejas de preguntas a cinco participantes codificados P01--P05. Las preguntas siguientes reproducen el instrumento que originó los registros; sus respuestas se conservan en \path{datos/kano_respuestas.csv}. La técnica separa presencia y ausencia de una misma característica.
-\noindent\textbf{Escala aplicada:} 1 = Me gusta; 2 = Es algo que espero; 3 = Me resulta indiferente; 4 = Puedo tolerarlo; 5 = No me gusta.
+\noindent\textbf{Escala aplicada:} Me gusta; Es algo que espero; Me resulta indiferente; Puedo tolerarlo; No me gusta. El CSV conserva estas etiquetas textuales con punto final. Para consultar la matriz se asignan, en ese orden, las posiciones 1 a 5; no se altera la respuesta almacenada.
 \begin{enumerate}
 \item \textbf{K01 (RF-04) — Registro de matrícula en línea.} \textit{Funcional:} ¿Cómo se sentiría si pudiera registrar la matrícula en línea en el paralelo seleccionado, siempre que haya cupo? \textit{Disfuncional:} ¿Cómo se sentiría si la matrícula solo pudiera registrarse de forma presencial?
 \item \textbf{K02 (RF-06) — Comprobante digital de matrícula.} \textit{Funcional:} ¿Cómo se sentiría si, al confirmar la matrícula, el sistema generara un comprobante digital con código, estudiante, paralelo y período? \textit{Disfuncional:} ¿Cómo se sentiría si, al confirmar la matrícula, no se entregara ningún comprobante digital?
@@ -11,8 +11,9 @@ Se aplicaron ocho parejas de preguntas a cinco participantes codificados P01--P0
 \item \textbf{K07 (RNF-04) — Matrícula simulada sin ayuda.} \textit{Funcional:} ¿Cómo se sentiría si pudiera completar una matrícula simulada sin ayuda y en cinco minutos o menos, la primera vez que usa el sistema? \textit{Disfuncional:} ¿Cómo se sentiría si requiriera ayuda o más de cinco minutos para completar una matrícula simulada la primera vez?
 \item \textbf{K08 (RNF-05) — Lectura móvil sin desplazamiento horizontal.} \textit{Funcional:} ¿Cómo se sentiría si pudiera consultar la matrícula y las notas en su teléfono sin desplazamiento horizontal? \textit{Disfuncional:} ¿Cómo se sentiría si, al consultar la matrícula y las notas en su teléfono, la pantalla se desplazara horizontalmente?
 \end{enumerate}
-\noindent\textbf{Matriz de evaluación:} filas funcionales y columnas disfuncionales (opciones 1 a 5).
-\begin{center}\small
+\noindent\textbf{Matriz de evaluación:} las filas corresponden a respuestas funcionales y las columnas a disfuncionales (posiciones 1 a 5).
+\begin{table}[htbp]\centering\small
+\caption{Matriz de evaluación de Kano}\label{tab:kano-matriz}
 \begin{tabular}{c|ccccc}
 \toprule
 F\textbackslash{}D & 1 & 2 & 3 & 4 & 5 \\\midrule
@@ -22,6 +23,7 @@ F\textbackslash{}D & 1 & 2 & 3 & 4 & 5 \\\midrule
 4 & R & I & I & I & M \\
 5 & R & R & R & R & Q \\
 \bottomrule
-\end{tabular}
-\end{center}
-Las etiquetas resultantes significan A: atractiva; O: unidimensional; M: obligatoria; I: indiferente; R: inversa; Q: cuestionable. Cada pareja se evalúa de forma independiente. Para resumir una característica se empleará su categoría modal; en caso de empate se conservarán todas las categorías empatadas. Las preguntas efectivamente aplicadas no se modifican retrospectivamente.
+\end{tabular}\end{table}
+Las etiquetas resultantes significan A: atractiva; O: unidimensional; M: obligatoria; I: indiferente; R: inversa; Q: cuestionable. Cada pareja se evalúa de forma independiente utilizando la tabla~\ref{tab:kano-matriz}. Para resumir una característica se empleará su categoría modal; en caso de empate se conservarán todas las categorías empatadas. Las preguntas efectivamente aplicadas no se modifican retrospectivamente.
+
+La codificación se contrastó con el instrumento aplicado. Entre las 40 parejas se conserva una respuesta Q de K07; las categorías por persona se reproducen mediante \path{datos/calcular_resultados.py}.

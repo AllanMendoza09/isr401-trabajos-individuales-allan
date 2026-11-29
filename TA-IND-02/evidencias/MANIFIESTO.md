@@ -1,6 +1,6 @@
 # Manifiesto de evidencias anonimizadas — TA-IND-02
 
-Las fechas corresponden al registro de envío de las encuestas. Los archivos originales se conservan fuera del repositorio; aquí se consigna únicamente la huella SHA-256 proporcionada para cada archivo privado. La duración y el rol de las personas no figuran en las fuentes recibidas.
+Las fechas corresponden a los envíos registrados de encuestas y votaciones. Los archivos originales se conservan fuera del repositorio; aquí se consigna únicamente la huella SHA-256 proporcionada para cada archivo privado. La duración y el rol de las personas no figuran en las fuentes recibidas.
 
 | Código | Rol general en el dominio | Técnica | Fecha de respuesta | Duración | Archivo privado de evidencia | SHA-256 |
 |---|---|---|---|---|---|---|
@@ -16,3 +16,5 @@ Las fechas corresponden al registro de envío de las encuestas. Los archivos ori
 **Consentimiento y custodia:** El responsable confirma que P01–P08 firmaron el consentimiento original antes de responder. El texto y los formularios firmados se conservan sin modificaciones fuera del repositorio público; el manifiesto no sustituye esas evidencias ni verifica la fecha de firma. Las fechas consignadas aquí corresponden a los envíos de respuestas.
 
 La comprobación criptográfica de estos valores exige disponer de cada imagen original; las huellas aquí consignadas no prueban por sí solas la identidad, la edad, la fecha de firma ni el consentimiento previo. Los formularios firmados y los datos identificables se conservan exclusivamente en el archivo privado correspondiente.
+
+Las evidencias se obtuvieron en FORM-SIM-01 y fueron utilizadas en TA-IND-02 con autorización del docente, según confirmación del responsable. El formulario identificado P03 se reconoce por la recepción de las 15:51:14 y P04 por las 15:53:50 del 27 de noviembre. La verificación de los originales y de la fecha de autorización se realiza en el archivo institucional privado.

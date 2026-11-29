@@ -1,0 +1,23 @@
+\section{Comparación de prioridades y correlación de rangos}\label{sec:comparacion}
+\subsection{Datos y reglas de ordenación}
+La comparación emplea las categorías MoSCoW de \ref{sec:moscow}, las respuestas a las ocho características de \ref{sec:kano} y los votos del apartado \ref{sec:votacion}. Los archivos \path{datos/calculos/} se generan a partir de los CSV de campo con \path{datos/calcular_resultados.py}, sin introducir puntuaciones nuevas. MoSCoW expresa el alcance mínimo propuesto; Kano describe el tipo de reacción a ocho características y la votación refleja las preferencias de las tres personas consultadas. Por ello Kano se confronta por característica y no se transforma en un rango numérico de veinte requisitos.
+
+Se asigna el rango 1 a la prioridad más alta: Must, Should, Could y Won't, en ese orden; los requisitos de una misma categoría comparten el rango medio de sus posiciones. La votación se ordena de mayor a menor puntaje, también con rangos medios ante empates. El coeficiente de Spearman se obtiene como correlación de Pearson sobre los dos vectores de rangos, sin aplicar la fórmula de diferencias cuadráticas que supone ausencia de empates:
+\begin{equation}\label{eq:spearman}
+\rho_s=\frac{\sum_{i=1}^{20}(r_{Mi}-\bar r_M)(r_{Vi}-\bar r_V)}{\sqrt{\sum_{i=1}^{20}(r_{Mi}-\bar r_M)^2\sum_{i=1}^{20}(r_{Vi}-\bar r_V)^2}}.
+\end{equation}
+En ambos vectores $\bar r_M=\bar r_V=10{,}5$. El resultado calculado con los veinte requisitos es $\rho_s=0{,}660499941$, redondeado a $0{,}6605$. Indica asociación positiva entre las ordenaciones observadas, no coincidencia completa ni validez estadística para otras poblaciones. Si todos los elementos de una ordenación tuvieran igual categoría o puntuación, su varianza sería cero y el coeficiente no estaría definido.
+
+\subsection{Discrepancias observadas}
+La tabla~\ref{tab:discrepancias} presenta todos los requisitos ordenados por magnitud de discrepancia. El rango compartido de los nueve Must es 5,0 y el de los cuatro Could es 18,5. La mayor divergencia corresponde a RF-12: obtuvo 18 votos y rango 6,5, aunque figura como Could (18,5), con diferencia de +12,0 posiciones. Este reporte de matrícula es apreciado por las personas encuestadas, pero no se considera indispensable para formalizar matrículas o registrar calificaciones. RF-03 obtuvo 11 votos y rango 14,5 pese a ser Must (rango 5,0): conocer los paralelos ofertados conserva una dependencia funcional con RF-04 aunque reciba menos puntos.
+
+\begingroup\scriptsize\setlength{\tabcolsep}{4pt}
+\input{tablas/tabla_comparacion.tex}
+\endgroup
+La figura~\ref{fig:rangos} representa los rangos obtenidos sin suprimir los empates.
+\input{tablas/figura_rangos.tex}
+
+\subsection{Lectura conjunta de Kano y prioridades}
+La tabla~\ref{tab:triangulacion} cruza las ocho características realmente consultadas con su categoría MoSCoW, sus votos y las frecuencias A, O, M, I, R y Q. Las cuatro características K02--K05 son predominantemente unidimensionales; K01 y K08, indiferentes; K06 y K07, atractivas. K07 conserva una respuesta cuestionable (Q); no se alteró ni se eliminó. Por ejemplo, RF-04 sigue siendo Must y recibe 31 votos pese a que K01 fue predominantemente indiferente, lo que muestra que una reacción Kano aislada no sustituye el análisis de obligatoriedad y dependencias.
+\input{tablas/tabla_kano.tex}
+\noindent\textbf{Límites de interpretación.} Se trabajó con cinco personas para Kano y tres para votación, mediante una muestra no probabilística. Las categorías se obtienen de preferencias, no de pruebas operativas. Los umbrales de calidad, esfuerzos relativos y reglas escolares son propuestas académicas, no parámetros institucionales confirmados.

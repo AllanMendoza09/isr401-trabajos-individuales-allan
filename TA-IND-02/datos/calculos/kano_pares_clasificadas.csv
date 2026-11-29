@@ -1,0 +1,41 @@
+participante_id,caracteristica_id,funcional,disfuncional,categoria
+P01,K01,Me gusta.,Puedo tolerarlo.,A
+P01,K02,Me resulta indiferente.,Puedo tolerarlo.,I
+P01,K03,Me resulta indiferente.,No me gusta.,M
+P01,K04,Me gusta.,No me gusta.,O
+P01,K05,Es algo que espero.,Puedo tolerarlo.,I
+P01,K06,Me gusta.,Puedo tolerarlo.,A
+P01,K07,Me gusta.,Puedo tolerarlo.,A
+P01,K08,Puedo tolerarlo.,Puedo tolerarlo.,I
+P03,K01,Es algo que espero.,No me gusta.,M
+P03,K02,Me gusta.,No me gusta.,O
+P03,K03,Me gusta.,No me gusta.,O
+P03,K04,Es algo que espero.,No me gusta.,M
+P03,K05,Me gusta.,No me gusta.,O
+P03,K06,Me gusta.,Puedo tolerarlo.,A
+P03,K07,Me gusta.,Me gusta.,Q
+P03,K08,Puedo tolerarlo.,Me gusta.,R
+P04,K01,Es algo que espero.,Me resulta indiferente.,I
+P04,K02,Es algo que espero.,Puedo tolerarlo.,I
+P04,K03,Es algo que espero.,Puedo tolerarlo.,I
+P04,K04,Es algo que espero.,Puedo tolerarlo.,I
+P04,K05,Me gusta.,Me resulta indiferente.,A
+P04,K06,Me gusta.,Puedo tolerarlo.,A
+P04,K07,Es algo que espero.,Me resulta indiferente.,I
+P04,K08,Es algo que espero.,Me resulta indiferente.,I
+P02,K01,Es algo que espero.,Puedo tolerarlo.,I
+P02,K02,Me gusta.,No me gusta.,O
+P02,K03,Me gusta.,No me gusta.,O
+P02,K04,Me gusta.,No me gusta.,O
+P02,K05,Me gusta.,No me gusta.,O
+P02,K06,Me gusta.,No me gusta.,O
+P02,K07,Me gusta.,Puedo tolerarlo.,A
+P02,K08,Me gusta.,Puedo tolerarlo.,A
+P05,K01,Es algo que espero.,Puedo tolerarlo.,I
+P05,K02,Me gusta.,No me gusta.,O
+P05,K03,Me gusta.,Es algo que espero.,A
+P05,K04,Me gusta.,No me gusta.,O
+P05,K05,Me resulta indiferente.,No me gusta.,M
+P05,K06,Es algo que espero.,Puedo tolerarlo.,I
+P05,K07,Es algo que espero.,No me gusta.,M
+P05,K08,Es algo que espero.,No me gusta.,M
